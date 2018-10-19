@@ -1,0 +1,1 @@
+For new people checkout our [Intro page](https://github.com/49thSecurityDivision/lab/wiki/Intro).
