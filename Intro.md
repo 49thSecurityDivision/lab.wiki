@@ -1,8 +1,6 @@
-Welcome to the lab wiki! 
+# Lab
 
 <img src="https://www.49sd.com/content/images/2017/04/49sdLogo-1.png" alt="49th Logo" alight="center" height="300" width="300">
-
-# Lab
 
 ## What is it?
 
@@ -31,3 +29,6 @@ We will be using a whole host of security tools as well:
 - vCenter - used to host our vm infrastructure
 - Splunk - used to aggregate logs and monitor internal traffic
 - pfSense firewall - used to segment internal networks and simulate attack environments
+
+## Who can help/be involved?
+This is github and everything is opensource so anyone can help out with this. The majority of this will be done by lab trolls and lab minions (link to definition), as they will be in charge of approval processes to all official lab repos.
